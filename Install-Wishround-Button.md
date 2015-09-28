@@ -23,7 +23,7 @@ dev@wishround.com
 
 
 ### Example of button installation
-[Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
+[Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0) |
 [On hover](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
 
 ### ico, png, other Wishround graphics
