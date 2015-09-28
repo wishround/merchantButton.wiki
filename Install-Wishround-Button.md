@@ -23,8 +23,8 @@ dev@wishround.com
 
 
 ### Example of button installation
-[Стандартное положение](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
-[При наведении курсора (hover)](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
+[Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0)
+[On hover](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
 
 ### ico, png, other Wishround graphics
 [Download from Dropbox](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
