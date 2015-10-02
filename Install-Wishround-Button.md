@@ -20,6 +20,11 @@ Please provide Dev & Prod environment URL's for adding them to Wishround system
 Integrations team: 
 dev@wishround.com
 
+### Add Wishround servers to white list
+Please add our servers to white list of your anti-spam or anti-ddos filters.
+Out subnet masks is: 104.47.xx.xx
+
+
 ### Youtube example of How it works
 [Video on Youtube.com](https://www.youtube.com/watch?v=-GNhQx_DMfk)
 
