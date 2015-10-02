@@ -2,9 +2,11 @@
 
 ***
 1. In `<head>` section of item page add
+
 `<script type="text/javascript" src="source_site"></script>`
 
 2. On item page add button (with Wishround style) 
+
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'pl'}); return false;">Wish It!</a>`
 
 Parameters `source_site` and `merchant_id` will be provided individually.
