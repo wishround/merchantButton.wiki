@@ -3,13 +3,13 @@
 ***
 1. In `<head>` section of item page add
 
-`<script type="text/javascript" src="source_site"></script>`
+`<script type="text/javascript" src="https://wishround.com/ua/content/js/mwishitif.min.js"></script>`
 
 2. On item page add button in your style (with Wishround ico) 
 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'pl'}); return false;">Na prezent!</a>`
 
-Parameters `source_site` and `merchant_id` will be provided individually.
+Parameter `merchant_id` will be provided individually.
 For localization, you can switch Wishround languages by using `lang` parameter (`'pl','en','ua'`)
 Default parameter for Poland is `'pl'` Please provide text 'Wish It!' for English version, if exist.
 ***
