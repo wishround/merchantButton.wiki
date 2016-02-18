@@ -26,11 +26,11 @@ So code need to modify like that:
 Please provide Dev & Prod environment URL's for adding them to Wishround system
 
 Integrations team: 
-dev@wishround.com
+support@wishround.com
 
 ### Add Wishround servers to white list
 Please add our servers to white list of your anti-spam or anti-ddos filters.
-Our subnet masks is: 104.47.xx.xx
+Our subnet masks is: `104.47.xx.xx`
 
 
 ### Youtube example of How it works
