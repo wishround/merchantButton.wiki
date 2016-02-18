@@ -13,6 +13,14 @@ Parameter `merchant_id` will be provided individually.
 For localization, you can switch Wishround languages by using `lang` parameter (`'pl','en','ua'`)
 Default parameter for Poland is `'pl'` Please provide text 'Wish It!' for English version, if exist.
 ***
+If you want to install "Na prezent!" button not only on product page, you can use additional parameter "pu" to provide product URL for Wishround parser directly.
+For example, you want to add "Na prezent!" in items gallery, on small preview of the products.
+If you will not provide "pu" parameter Wishround engine will not understand which product user wants.
+So code need to modify like that:
+
+`<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', pu:'http://yourstore/productpage', lang: 'pl'}); return false;">Na prezent!</a>`
+
+***
 
 ### Development & Production
 Please provide Dev & Prod environment URL's for adding them to Wishround system
