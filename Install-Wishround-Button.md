@@ -64,10 +64,5 @@ Our subnet masks is: `104.47.xx.xx`
 ### ico, png, other Wishround graphics
 [Download from Dropbox](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
 
-
-### Main Process
-1. Wishround parses all needed information from item page and creates a Wish.
-2. All you need to do - just install a button with code on your items pages
-
-### Highly recommended!
+### Highly recommended:heavy_exclamation_mark:
 Do not show "Wish It!" button on out-of-stock items (you need to configure your site)
