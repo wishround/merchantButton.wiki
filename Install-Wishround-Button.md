@@ -1,10 +1,21 @@
 ![Wish It! Button Image](https://az798174.vo.msecnd.net/mainprodcdn/13f65bc8f5644067aefa7a8450bf2f8977e4c09191ba422b92f8e527c5e343a6.png)
 
 # Contents
+[Use Case Workflow](#use-case-workflow) 
 [Button Code](#button-code)  
 [Development & Production](#development--production)  
 [Whitelist](#add-wishround-servers-to-white-list)  
 [Examples](#youtube-example-of-how-it-works)  
+
+
+### Use Case Workflow
+
+1. The customer on the Merchant's website chooses the goods or services, click "Wish It!" button.
+1. Wishround gets request from Button's code and check rights and Merchant domain
+1. Wishround parser starts to parse URL form request (product page URL)
+1. Wishround creates nice looking popup windows over Merchant site with Wish creation process.
+1. After creating the Wish (or in any time) User can return to website to continue shoping or go to Wish langing page on Wishround site.
+1. The next steps of crowdfunding process don't apply to Merchant website and goes on Wishround side.
 
 ### Button code:
 ***
