@@ -25,7 +25,7 @@
 
 `<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/pl_mwishitif.min.js"></script>`
 
-2. On item page add button in your style (with Wishround ico) 
+2. On item page add button in your style (with Wishround logo) 
 
 `<a href="#" onclick="wishroundCreateWishitIframe({mid: 'merchant_id', lang: 'pl'}); return false;">Na prezent!</a>`
 
