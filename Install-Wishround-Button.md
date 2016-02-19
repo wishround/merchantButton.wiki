@@ -55,7 +55,7 @@ Our subnet masks is: `104.47.xx.xx`
 
 ### Youtube example of How it works
 [Video on Youtube.com](https://www.youtube.com/watch?v=-GNhQx_DMfk)
-[![How It Works (for Users)](https://az798174.vo.msecnd.net/mainprodcdn/b5841857551245c69b0e0a446da49b40259e0388236049d88671f3ecca9884c8.png)](https://www.youtube.com/watch?v=-GNhQx_DMfk&list=PLr3uYOWdrwTXwmmsjO2TajpW6N8gV9B2F&index=3 "How It Works (for Users)")
+[![How It Works (for Users)](https://az798174.vo.msecnd.net/mainprodcdn/b5841857551245c69b0e0a446da49b40259e0388236049d88671f3ecca9884c8.png)](https://www.youtube.com/watch?v=fm1vrpYjULo "How It Works (for Users)")
 
 ### Example of button installation
 [Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0) |
