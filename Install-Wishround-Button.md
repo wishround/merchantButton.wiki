@@ -1,7 +1,7 @@
 ![Wish It! Button Image](https://az798174.vo.msecnd.net/mainprodcdn/13f65bc8f5644067aefa7a8450bf2f8977e4c09191ba422b92f8e527c5e343a6.png)
 
 # Contents
-[Use Case Workflow](#use-case-workflow) 
+[Use Case Workflow](#use-case-workflow)  
 [Button Code](#button-code)  
 [Development & Production](#development--production)  
 [Whitelist](#add-wishround-servers-to-white-list)  
