@@ -58,8 +58,8 @@ Our subnet masks is: `104.47.xx.xx`
 [![How It Works (for Users)](https://az798174.vo.msecnd.net/mainprodcdn/b5841857551245c69b0e0a446da49b40259e0388236049d88671f3ecca9884c8.png)](https://www.youtube.com/watch?v=fm1vrpYjULo "How It Works (for Users)")
 
 ### Example of button installation
-[Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0) |
-[On hover](https://www.dropbox.com/s/y4lyhd26om1m01j/wish_it_button_on_hover.png?dl=0)
+[Standard](https://az798174.vo.msecnd.net/mainprodcdn/e7bfe63aca764671b16797c13b1a488bff2f551bac944092ab337125a196df13.png) |
+[On hover (invert colors](https://az798174.vo.msecnd.net/mainprodcdn/9eb791de6c904ebd86d67c077d1f34ab257f8b3b110647d7b37f944c1d22e78f.png)
 
 ### ico, png, other Wishround graphics
 [Download from Dropbox](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
