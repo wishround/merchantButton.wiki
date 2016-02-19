@@ -11,9 +11,11 @@
 ### Use Case Workflow
 
 1. The customer on the Merchant's website chooses the goods or services, click "Wish It!" button.
-1. Wishround gets request from Button's code and check rights and Merchant domain
-1. Wishround parser starts to parse URL form request (product page URL)
+![An example of Wishround button placement](https://az798174.vo.msecnd.net/mainprodcdn/92cb460a7afd4923882bcc55588ea42f0dbe8220bed54da180ace27c2e533f51.png)  
+1. Wishround gets request from Button's code and check rights and Merchant domain  
+1. Wishround parser starts to parse URL form request (product page URL)  
 1. Wishround creates nice looking popup windows over Merchant site with Wish creation process.
+![Start Wish Creating Process](https://az798174.vo.msecnd.net/mainprodcdn/7b33a01c86fd4909a48ec19807447c947059517b08e84d9eb4594fd4a30d3a33.png)
 1. After creating the Wish (or in any time) User can return to website to continue shoping or go to Wish langing page on Wishround site.
 1. The next steps of crowdfunding process don't apply to Merchant website and goes on Wishround side.
 
@@ -53,7 +55,7 @@ Our subnet masks is: `104.47.xx.xx`
 
 ### Youtube example of How it works
 [Video on Youtube.com](https://www.youtube.com/watch?v=-GNhQx_DMfk)
-
+[![How It Works (for Users)](https://az798174.vo.msecnd.net/mainprodcdn/b5841857551245c69b0e0a446da49b40259e0388236049d88671f3ecca9884c8.png)](https://www.youtube.com/watch?v=-GNhQx_DMfk&list=PLr3uYOWdrwTXwmmsjO2TajpW6N8gV9B2F&index=3 "How It Works (for Users)")
 
 ### Example of button installation
 [Standard](https://www.dropbox.com/s/jiekfimwd1rgyn3/wish_it_button_standart.png?dl=0) |
@@ -64,8 +66,8 @@ Our subnet masks is: `104.47.xx.xx`
 
 
 ### Main Process
-1. Wishround parses all needed information from item page and creates Wish.
-2. All you need to do - just install button with code on your items pages
+1. Wishround parses all needed information from item page and creates a Wish.
+2. All you need to do - just install a button with code on your items pages
 
 ### Highly recommended!
 Do not show "Wish It!" button on out-of-stock items (you need to configure your site)
