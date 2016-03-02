@@ -49,8 +49,9 @@ Integrations team:
 support@wishround.com
 
 ### Add Wishround servers to white list
-Please add our servers to white list of your anti-spam or anti-ddos filters.
-Our subnet masks is: `104.47.xx.xx`
+Please add our servers to white list of your anti-spam or anti-ddos filters.  
+Our subnet masks for Production is: `104.47.xx.xx`  
+Our subnet masks for Development is: `23.97.163.хх`  
 
 
 ### Youtube example of How it works
