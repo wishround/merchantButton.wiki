@@ -48,7 +48,7 @@ Please provide Dev & Prod environment URL's for adding them to Wishround system
 Integrations team: 
 support@wishround.com
 
-### Add Wishround servers to white list
+###:heavy_exclamation_mark:Add Wishround servers to white list
 Please add our servers to white list of your anti-spam or anti-ddos filters.  
 Our subnet masks for Production is: `104.47.xx.xx`  
 Our subnet masks for Development is: `23.97.163.хх`  
@@ -65,5 +65,5 @@ Our subnet masks for Development is: `23.97.163.хх`
 ### ico, png, other Wishround graphics
 [Download from Dropbox](https://www.dropbox.com/sh/9gos4ncml2l0tgc/AABeRFkCZzxSmgp2rbUQdDRca?dl=0)
 
-### Highly recommended:heavy_exclamation_mark:
+###:heavy_exclamation_mark:Highly recommended
 Do not show "Wish It!" button on out-of-stock items (you need to configure your site)
