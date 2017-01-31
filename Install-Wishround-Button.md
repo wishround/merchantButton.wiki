@@ -29,7 +29,7 @@ Wish it! (EN)
 ***
 1. In `<head>` section of item page add
 
-`<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/pl_mwishitif.min.js"></script>`
+`<script type="text/javascript" src="https://az798174.vo.msecnd.net/mainprodcdn/uk_mwishitif.min.js"></script>`
 
 2. On item page add button in your style (with Wishround logo) 
 
